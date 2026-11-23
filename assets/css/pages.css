@@ -1,0 +1,17 @@
+/* privacy, terms and 404 */
+.page .site-head { position: sticky; top: 0; }
+.back { margin-left: auto; display: inline-flex; align-items: center; gap: .5rem; font-size: .92rem; letter-spacing: .04em; text-decoration: none; color: var(--ink-2); }
+.back .ic { transform: rotate(180deg); }
+.back:hover { color: var(--rose); }
+.legal { max-width: 46rem; padding: clamp(48px, 8vw, 96px) 0 clamp(64px, 9vw, 120px); }
+.legal h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); line-height: 1.1; }
+.legal .updated { margin-top: .8rem; color: var(--ink-2); font-size: .92rem; }
+.legal h2 { font-size: 1.6rem; margin-top: 2.6rem; }
+.legal p, .legal ul { margin-top: .9rem; color: var(--ink-2); }
+.legal ul { padding-left: 1.2rem; }
+.legal li { margin-top: .35rem; }
+.legal li::marker { color: var(--rose); }
+.legal a { color: var(--rose); text-underline-offset: 3px; }
+.legal .btn { color: var(--rose-ink); text-decoration: none; }
+.nf { min-height: 50vh; display: grid; align-content: center; justify-items: start; gap: 1.2rem; }
+.nf p { margin: 0 0 .6rem; }
