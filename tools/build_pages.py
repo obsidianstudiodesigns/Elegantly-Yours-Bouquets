@@ -5,8 +5,8 @@ import re
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/"
-UPDATED = "23 November 2026"
-UPDATED_ISO = "2026-11-23"
+UPDATED = "1 December 2026"
+UPDATED_ISO = "2026-12-01"
 SPRITE = (ROOT / "_source" / "sprite.txt").read_text()
 SPRITE_BLOCK = f'<!--sprite:start--><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">{SPRITE}</svg><!--sprite:end-->'
 
@@ -174,9 +174,10 @@ idx.write_text(html)
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>{BASE}assets/img/og-share.jpg</image:loc></image:image>
-    <image:image><image:loc>{BASE}assets/img/lace-ball-lg.webp</image:loc></image:image>
-    <image:image><image:loc>{BASE}assets/img/blush-lilac-lg.webp</image:loc></image:image>
-    <image:image><image:loc>{BASE}assets/img/peach-posy-lg.webp</image:loc></image:image>
+    <image:image><image:loc>{BASE}assets/img/work/lace-01-lg.webp</image:loc></image:image>
+    <image:image><image:loc>{BASE}assets/img/work/flowers-02-lg.webp</image:loc></image:image>
+    <image:image><image:loc>{BASE}assets/img/work/both-02-lg.webp</image:loc></image:image>
+    <image:image><image:loc>{BASE}assets/img/work/tables-01-lg.webp</image:loc></image:image>
   </url>
   <url><loc>{BASE}privacy.html</loc><lastmod>{UPDATED_ISO}</lastmod><priority>0.3</priority></url>
   <url><loc>{BASE}terms.html</loc><lastmod>{UPDATED_ISO}</lastmod><priority>0.3</priority></url>

@@ -50,19 +50,7 @@ webp(gen / "hero-tall.png", "hero-tall", [864, 560], quality=80)
 webp(gen / "atelier.png", "atelier", [1280, 720])
 webp(gen / "keepsake.png", "keepsake", [960, 600])
 
-fb = SRC / "fb"
-real = {
-    "p6": ("lace-ball", None),
-    "p7": ("blush-lilac", None),
-    "p8": ("peach-posy", None),
-    "p3": ("ivory-rose", (0, 0, 1, 0.82)),
-    "p1": ("centre-tall-1", None),
-    "p2": ("centre-tall-2", None),
-    "p4": ("centre-mirror", None),
-    # p5 is a logo banner, not a photo of work
-}
-for k, (v, crop) in real.items():
-    webp(fb / f"{k}.jpg", v, [1000, 600], quality=80, grade=True, crop=crop)
+# the gallery and centrepiece photos now come from the client folders: see build_gallery.py
 
 # logo -----------------------------------------------------------------------
 logo = Image.open(SRC / "logo" / "logo-full.png").convert("RGBA")

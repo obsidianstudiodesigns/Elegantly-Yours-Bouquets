@@ -57,19 +57,43 @@
     })
   );
 
-  // lightbox
+  // lightbox, with next/previous inside the same collection
   const dlg = document.querySelector("[data-lightbox-dialog]");
   const lbImg = dlg?.querySelector("[data-lightbox-img]");
   const lbCap = dlg?.querySelector("[data-lightbox-cap]");
-  document.querySelectorAll("[data-lightbox]").forEach((t) =>
+  const navBtns = dlg ? [...dlg.querySelectorAll("[data-lightbox-step]")] : [];
+  const triggers = [...document.querySelectorAll("[data-lightbox]")];
+  let group = [], at = 0;
+  const show = (i) => {
+    at = (i + group.length) % group.length;
+    const t = group[at];
+    lbImg.src = t.dataset.lightbox;
+    lbImg.alt = t.querySelector("img")?.alt || "";
+    lbCap.textContent = t.dataset.caption || "";
+  };
+  triggers.forEach((t) =>
     t.addEventListener("click", () => {
       if (!dlg?.showModal) return;
-      lbImg.src = t.dataset.lightbox;
-      lbImg.alt = t.querySelector("img")?.alt || "";
-      lbCap.textContent = t.dataset.caption || "";
+      group = t.dataset.group ? triggers.filter((x) => x.dataset.group === t.dataset.group) : [t];
+      navBtns.forEach((b) => (b.hidden = group.length < 2));
+      show(group.indexOf(t));
       dlg.showModal();
     })
   );
+  navBtns.forEach((b) => b.addEventListener("click", () => show(at + Number(b.dataset.lightboxStep))));
+  dlg?.addEventListener("keydown", (e) => {
+    if (group.length < 2) return;
+    if (e.key === "ArrowRight") show(at + 1);
+    if (e.key === "ArrowLeft") show(at - 1);
+  });
+  let sx = null;
+  dlg?.addEventListener("touchstart", (e) => (sx = e.touches[0].clientX), { passive: true });
+  dlg?.addEventListener("touchend", (e) => {
+    if (sx === null || group.length < 2) return;
+    const dx = e.changedTouches[0].clientX - sx;
+    if (Math.abs(dx) > 50) show(at + (dx < 0 ? 1 : -1));
+    sx = null;
+  });
   dlg?.querySelector("[data-lightbox-close]")?.addEventListener("click", () => dlg.close());
   dlg?.addEventListener("click", (e) => { if (e.target === dlg || e.target.tagName === "FIGURE") dlg.close(); });
 
@@ -88,9 +112,10 @@
     const nice = date ? new Date(date + "T12:00").toLocaleDateString("en-ZA", { day: "numeric", month: "long", year: "numeric" }) : "";
     const lines = [
       `Hello Elegantly Yours, my name is ${name}.`,
-      nice && `Wedding date: ${nice}`,
-      `I'm looking for: ${d.get("need")}`,
+      nice && `Date of my occasion: ${nice}`,
+      `I would like: ${d.get("need")}`,
       d.get("colours") && `Colours: ${String(d.get("colours")).trim()}`,
+      d.get("budget") && `Budget: ${String(d.get("budget")).trim()}`,
       d.get("message") && String(d.get("message")).trim(),
     ].filter(Boolean);
     window.open(`https://wa.me/27832726115?text=${encodeURIComponent(lines.join("\n"))}`, "_blank", "noopener");

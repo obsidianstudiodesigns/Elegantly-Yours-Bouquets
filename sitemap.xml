@@ -2,14 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/og-share.jpg</image:loc></image:image>
-    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/lace-ball-lg.webp</image:loc></image:image>
-    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/blush-lilac-lg.webp</image:loc></image:image>
-    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/peach-posy-lg.webp</image:loc></image:image>
+    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/work/lace-01-lg.webp</image:loc></image:image>
+    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/work/flowers-02-lg.webp</image:loc></image:image>
+    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/work/both-02-lg.webp</image:loc></image:image>
+    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/work/tables-01-lg.webp</image:loc></image:image>
   </url>
-  <url><loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/privacy.html</loc><lastmod>2026-11-23</lastmod><priority>0.3</priority></url>
-  <url><loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/terms.html</loc><lastmod>2026-11-23</lastmod><priority>0.3</priority></url>
+  <url><loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/privacy.html</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
+  <url><loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/terms.html</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
 </urlset>
