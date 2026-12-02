@@ -44,12 +44,7 @@ def webp(src, name, widths, quality=80, grade=False, crop=None):
 
 
 # photos ---------------------------------------------------------------------
-gen = SRC / "gen"
-webp(gen / "hero-wide.png", "hero-wide", [1536, 1024], quality=82)
-webp(gen / "hero-tall.png", "hero-tall", [864, 560], quality=80)
-webp(gen / "atelier.png", "atelier", [1280, 720])
-webp(gen / "keepsake.png", "keepsake", [960, 600])
-
+# no AI-generated images: the client asked for her own photos only (see build_features.py)
 # the gallery and centrepiece photos now come from the client folders: see build_gallery.py
 
 # logo -----------------------------------------------------------------------
@@ -107,23 +102,26 @@ icon(512, pad=0.18).save(ROOT / "icon-maskable-512.png")
 print("icons done")
 
 # share image ----------------------------------------------------------------
+# pearl card: the client's logo on the left, two of her own bouquet photos on the right
+from PIL import ImageOps
 W, H = 1200, 630
-bg = Image.open(gen / "hero-wide.png").convert("RGB")
-s = max(W / bg.width, H / bg.height)
-bg = bg.resize((round(bg.width * s), round(bg.height * s)), Image.LANCZOS)
-x = bg.width - W
-bg = bg.crop((x, (bg.height - H) // 2, x + W, (bg.height - H) // 2 + H)).convert("RGBA")
-# pearl wash over the left so the lock-up reads cleanly
-grad = np.zeros((H, W), np.float32)
-xs = np.linspace(0, 1, W)
-grad[:] = np.clip(1.08 - xs * 1.55, 0, 0.94)
-wash = Image.new("RGBA", (W, H), PEARL + (0,))
-wash.putalpha(Image.fromarray((grad * 255).astype(np.uint8)))
-bg.alpha_composite(wash)
-lh = 560
+bg = Image.new("RGB", (W, H), PEARL).convert("RGBA")
+BQ = SRC / "bouquets"
+picks = [
+    BQ / "Lace only with rhinestone and accessories" / "WhatsApp Image 2026-11-30 at 11.05.55 (2).jpeg",
+    BQ / "Flowers and Lace" / "WhatsApp Image 2026-11-30 at 11.26.03.jpeg",
+]
+pw, gap, x = 290, 12, W
+for path in reversed(picks):
+    ph = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
+    ph = ImageOps.fit(ph, (pw, H), Image.LANCZOS, centering=(0.5, 0.6))
+    x -= pw
+    bg.paste(ph, (x, 0))
+    x -= gap
+lh = 540
 lw = round(logo.width * lh / logo.height)
 lg = logo.resize((lw, lh), Image.LANCZOS)
-bg.alpha_composite(lg, (64, (H - lh) // 2))
+bg.alpha_composite(lg, ((x - lw) // 2, (H - lh) // 2))
 bg.convert("RGB").save(IMG / "og-share.jpg", quality=86, optimize=True, progressive=True)
 print("og-share.jpg", (W, H))
 

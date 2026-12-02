@@ -22,7 +22,7 @@
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Elegantly Yours logo beside a bridal bouquet of ivory and dusty pink roses with pearls and crystal brooches on lace">
+<meta property="og:image:alt" content="The Elegantly Yours logo beside two of her handmade bouquets: a white lace and crystal ball, and pink and lilac roses with a lace collar">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Elegantly Yours Bouquets | Beautifully handcrafted. Uniquely yours.">
 <meta name="twitter:description" content="Luxury bouquets and elegant table décor, designed around your style, colours and vision.">
@@ -36,8 +36,7 @@
 
 <link rel="preload" href="assets/fonts/bodoni-moda-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jost-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/img/hero-tall-sm.webp" media="(max-width: 760px)">
-<link rel="preload" as="image" href="assets/img/hero-wide-lg.webp" imagesrcset="assets/img/hero-wide-sm.webp 1024w, assets/img/hero-wide-lg.webp 1536w" imagesizes="100vw" media="(min-width: 761px)">
+<link rel="preload" as="image" href="assets/img/logo-lg.webp" type="image/webp">
 <link rel="stylesheet" href="assets/css/style.css">
 <script>document.documentElement.classList.add("js")</script>
 
@@ -122,28 +121,28 @@
 <main id="main">
 
   <section class="hero" aria-labelledby="hero-title">
-    <picture class="hero-bg">
-      <source media="(max-width: 760px)" srcset="assets/img/hero-tall-sm.webp 560w, assets/img/hero-tall-lg.webp 864w" sizes="100vw">
-      <img src="assets/img/hero-wide-lg.webp" srcset="assets/img/hero-wide-sm.webp 1024w, assets/img/hero-wide-lg.webp 1536w" sizes="100vw" width="1536" height="864" alt="A bridal bouquet of ivory and dusty pink roses with pearl sprays and crystal brooches, resting on ivory lace" fetchpriority="high">
-    </picture>
     <div class="wrap hero-inner">
-      <p class="eyebrow rise" style="--d:0">Handmade in Roodepoort</p>
-      <h1 id="hero-title" class="rise" style="--d:1">Beautifully handcrafted. <em>Uniquely yours.</em></h1>
-      <p class="lede rise" style="--d:2">Luxury bouquets and elegant table décor, designed around your style, colours and vision.</p>
-      <p class="lede lede-2 rise" style="--d:2.5">From delicate lace to beautiful florals and glamorous embellishments, every creation is made with love and attention to detail.</p>
-      <div class="cta-row rise" style="--d:3">
-        <a class="btn btn-solid" href="#enquire">Plan Your Bouquet</a>
-        <a class="btn btn-line" href="#creations">Explore Our Creations</a>
+      <div class="hero-copy">
+        <h1 id="hero-title" class="rise" style="--d:1">Beautifully handcrafted. <em>Uniquely yours.</em></h1>
+        <p class="lede rise" style="--d:2">Luxury bouquets and elegant table décor, designed around your style, colours and vision.</p>
+        <p class="lede lede-2 rise" style="--d:2.5">From delicate lace to beautiful florals and glamorous embellishments, every creation is made with love and attention to detail.</p>
+        <div class="cta-row rise" style="--d:3">
+          <a class="btn btn-solid" href="#enquire">Plan Your Bouquet</a>
+          <a class="btn btn-line" href="#creations">Explore Our Creations</a>
+        </div>
       </div>
+      <picture class="hero-logo">
+        <source srcset="assets/img/logo-lg.webp" type="image/webp">
+        <img src="assets/img/logo-lg.png" width="720" height="734" alt="Elegantly Yours, wedding bouquets. Luxury handcrafted lace bridal bouquets." fetchpriority="high">
+      </picture>
     </div>
   </section>
 
   <section class="vow" aria-labelledby="vow-title">
     <div class="wrap vow-inner">
-      <picture class="vow-logo reveal">
-        <source srcset="assets/img/logo-sm.webp" type="image/webp">
-        <img src="assets/img/logo-sm.png" width="420" height="428" alt="Elegantly Yours, wedding bouquets. Luxury handcrafted lace bridal bouquets." loading="lazy">
-      </picture>
+      <figure class="vow-photo reveal">
+        <img src="assets/img/feature-lace-ball-sm.webp" srcset="assets/img/feature-lace-ball-sm.webp 560w, assets/img/feature-lace-ball-lg.webp 900w" sizes="(max-width: 900px) 80vw, 34vw" width="560" height="1003" alt="White lace ball bouquet covered in pearls and crystals with a silver rhinestone collar and diamante handle" loading="lazy">
+      </figure>
       <div class="vow-text">
         <h2 id="vow-title" class="reveal">Beautiful creations <em>made to last.</em></h2>
         <p class="reveal">Our artificial foam and silk flower bouquets, lace creations and customised designs offer beauty that lasts long after your special occasion.</p>
@@ -390,10 +389,22 @@
     </div>
   </section>
 
+  <section class="latest" id="latest" aria-labelledby="latest-title">
+    <div class="wrap latest-inner reveal">
+      <h2 id="latest-title">Our latest designs and events</h2>
+      <p>New creations and events are on their way. Follow along on Instagram and Facebook to see them first.</p>
+      <div class="cta-row latest-links">
+        <a class="btn btn-line" href="https://www.instagram.com/elegantlyyoursbouquets/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-instagram-logo"/></svg>Instagram</a>
+        <a class="btn btn-line" href="https://www.facebook.com/profile.php?id=61590870521428" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-facebook-logo"/></svg>Facebook</a>
+      </div>
+      <div class="masonry m3 latest-grid"><!--gallery:latest:start--><!--gallery:latest:end--></div>
+    </div>
+  </section>
+
   <section class="process" id="process" aria-labelledby="process-title">
     <div class="wrap process-grid">
       <div class="process-media">
-        <img class="reveal" src="assets/img/atelier-sm.webp" srcset="assets/img/atelier-sm.webp 720w, assets/img/atelier-lg.webp 1280w" sizes="(max-width: 900px) 100vw, 48vw" width="720" height="540" alt="Hands pinning a crystal brooch into a half-made bouquet of ivory and pink roses, with ribbon and pearls on the table" loading="lazy">
+        <img class="reveal" src="assets/img/feature-lilac-sm.webp" srcset="assets/img/feature-lilac-sm.webp 640w, assets/img/feature-lilac-lg.webp 1000w" sizes="(max-width: 900px) 100vw, 44vw" width="640" height="1146" alt="Pink, lilac and ivory flower bouquet with a ruffled lace collar, pearl drapes and a diamante handle, on white rose lace" loading="lazy">
       </div>
       <div class="process-text">
         <h2 id="process-title" class="reveal">From your vision to your finished creation.</h2>
@@ -427,7 +438,7 @@
       </div>
       <div class="bento">
         <figure class="b-photo reveal">
-          <img src="assets/img/keepsake-sm.webp" srcset="assets/img/keepsake-sm.webp 600w, assets/img/keepsake-lg.webp 960w" sizes="(max-width: 760px) 100vw, 40vw" width="600" height="800" alt="A bridal bouquet displayed under a glass dome on a bedroom dresser beside a framed wedding photograph" loading="lazy">
+          <img src="assets/img/feature-bride-sm.webp" srcset="assets/img/feature-bride-sm.webp 600w, assets/img/feature-bride-lg.webp 900w" sizes="(max-width: 760px) 100vw, 40vw" width="600" height="901" alt="A bride holding a pink and lilac rose bouquet with a lace and pearl collar" loading="lazy">
         </figure>
         <div class="b-cell b-lace reveal">
           <h3>Beautiful without wilting</h3>
@@ -456,15 +467,14 @@
         <p class="sub">Let's create something beautiful, Elegantly Yours.</p>
         <p>From elegant bridal bouquets to glamorous table décor, your vision inspires our creations. Share your ideas, colours and budget, and let us create something uniquely yours.</p>
         <p class="enquire-cta">Contact us to begin your custom design.</p>
+        <p class="enquire-below">Contact us at the below details.</p>
         <ul class="contact">
           <li><svg class="ic" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg><span class="contact-k">WhatsApp</span><a href="https://wa.me/27832726115" target="_blank" rel="noopener">083 272 6115</a></li>
           <li><svg class="ic" aria-hidden="true"><use href="#i-envelope-simple"/></svg><span class="contact-k">Email</span><a href="mailto:elegantlyyoursbouquets@gmail.com">elegantlyyoursbouquets@gmail.com</a></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-instagram-logo"/></svg><span class="contact-k">Instagram</span><a href="https://www.instagram.com/elegantlyyoursbouquets/" target="_blank" rel="noopener">@elegantlyyoursbouquets</a></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-facebook-logo"/></svg><span class="contact-k">Facebook</span><a href="https://www.facebook.com/profile.php?id=61590870521428" target="_blank" rel="noopener">Elegantly Yours Bouquets</a></li>
           <li><svg class="ic" aria-hidden="true"><use href="#i-map-pin"/></svg><span class="contact-k">Studio</span><span>Roodepoort, Gauteng</span></li>
         </ul>
-        <div class="socials">
-          <a href="https://www.instagram.com/elegantlyyoursbouquets/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic" aria-hidden="true"><use href="#i-instagram-logo"/></svg></a>
-          <a href="https://www.facebook.com/profile.php?id=61590870521428" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic" aria-hidden="true"><use href="#i-facebook-logo"/></svg></a>
-        </div>
       </div>
 
       <form class="form reveal" data-form novalidate>
