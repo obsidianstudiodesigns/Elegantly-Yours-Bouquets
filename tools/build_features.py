@@ -19,8 +19,8 @@ FEATURES = {
     # name: (folder, file, crop fractions or None, widths)
     "feature-lace-ball": (LACE, f("11.05.55 (2)"), None, (900, 560)),
     "feature-lilac": (BOTH, f("11.26.03"), None, (1000, 640)),
-    # stand-in until the client's bride photo (pink bouquet, lace collar, pearl drape) arrives
-    "feature-bride": (BOTH, f("11.26.02 (1)"), None, (900, 600)),
+    # the bride photo the client chose (sent on WhatsApp, 2 Dec 2026)
+    "feature-bride": ("Client extras", "bride-pink-lace-collar.jpg", None, (900, 600)),
     # the rose-lace cloth from her own photo, used as a texture
     "texture-lace": (LACE, f("11.05.55 (2)"), (0, 0, 1, .22), (1000, 600)),
 }

@@ -16,7 +16,6 @@ Live: https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/
 
 ## To confirm with the client
 
-- The original file of the bride photo she chose (pink bouquet with lace collar and pearl drape). `feature-bride` uses her closest bride photo until it arrives.
 - Photos for "Our latest designs and events" as she finishes them: add a `latest` list to `tools/build_gallery.py`; the empty grid is hidden until then.
 - Her .co.za address once the domain is set up (she wants it under "Elegantly Yours", not "Bouquets"). Gmail stays on the site meanwhile.
 
