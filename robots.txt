@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/sitemap.xml
+Sitemap: https://elegantlyyours.co.za/sitemap.xml

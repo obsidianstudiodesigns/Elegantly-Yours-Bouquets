@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/</loc>
+    <loc>https://elegantlyyours.co.za/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/og-share.jpg</image:loc></image:image>
-    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/work/lace-01-lg.webp</image:loc></image:image>
-    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/work/flowers-02-lg.webp</image:loc></image:image>
-    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/work/both-02-lg.webp</image:loc></image:image>
-    <image:image><image:loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/assets/img/work/tables-01-lg.webp</image:loc></image:image>
+    <image:image><image:loc>https://elegantlyyours.co.za/assets/img/og-share.jpg</image:loc></image:image>
+    <image:image><image:loc>https://elegantlyyours.co.za/assets/img/work/lace-01-lg.webp</image:loc></image:image>
+    <image:image><image:loc>https://elegantlyyours.co.za/assets/img/work/flowers-02-lg.webp</image:loc></image:image>
+    <image:image><image:loc>https://elegantlyyours.co.za/assets/img/work/both-02-lg.webp</image:loc></image:image>
+    <image:image><image:loc>https://elegantlyyours.co.za/assets/img/work/tables-01-lg.webp</image:loc></image:image>
   </url>
-  <url><loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/privacy.html</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
-  <url><loc>https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/terms.html</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
+  <url><loc>https://elegantlyyours.co.za/privacy.html</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
+  <url><loc>https://elegantlyyours.co.za/terms.html</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
 </urlset>

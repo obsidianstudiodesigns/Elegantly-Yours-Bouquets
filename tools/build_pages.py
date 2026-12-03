@@ -4,7 +4,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = "https://obsidianstudiodesigns.github.io/Elegantly-Yours-Bouquets/"
+BASE = "https://elegantlyyours.co.za/"
 UPDATED = "1 December 2026"
 UPDATED_ISO = "2026-12-01"
 SPRITE = (ROOT / "_source" / "sprite.txt").read_text()
@@ -67,7 +67,7 @@ def shell(title, desc, slug, body, robots="index, follow"):
 
 
 CONTACT = ('<a href="tel:+27832726115">083 272 6115</a> (call or WhatsApp) or '
-           '<a href="mailto:elegantlyyoursbouquets@gmail.com">elegantlyyoursbouquets@gmail.com</a>')
+           '<a href="mailto:info@elegantlyyours.co.za">info@elegantlyyours.co.za</a>')
 
 privacy = f"""
 <h1>Privacy policy</h1>
@@ -152,11 +152,11 @@ notfound = """
 (ROOT / "privacy.html").write_text(shell("Privacy policy", "How Elegantly Yours Bouquets handles personal information under POPIA.", "privacy.html", privacy))
 (ROOT / "terms.html").write_text(shell("Terms of use", "Terms of use for the Elegantly Yours Bouquets website.", "terms.html", terms))
 nf = shell("Page not found", "This page could not be found.", "404.html", notfound, robots="noindex")
-# GitHub Pages serves 404.html from any depth, so use absolute asset paths there
-nf = nf.replace('href="assets/', 'href="/Elegantly-Yours-Bouquets/assets/').replace('href="favicon', 'href="/Elegantly-Yours-Bouquets/favicon') \
-       .replace('href="apple-touch', 'href="/Elegantly-Yours-Bouquets/apple-touch').replace('href="site.web', 'href="/Elegantly-Yours-Bouquets/site.web') \
-       .replace('href="./"', 'href="/Elegantly-Yours-Bouquets/"').replace('href="privacy.html"', 'href="/Elegantly-Yours-Bouquets/privacy.html"') \
-       .replace('href="terms.html"', 'href="/Elegantly-Yours-Bouquets/terms.html"')
+# GitHub Pages serves 404.html from any depth, so use root-absolute asset paths there
+nf = nf.replace('href="assets/', 'href="/assets/').replace('href="favicon', 'href="/favicon') \
+       .replace('href="apple-touch', 'href="/apple-touch').replace('href="site.web', 'href="/site.web') \
+       .replace('href="./"', 'href="/"').replace('href="privacy.html"', 'href="/privacy.html"') \
+       .replace('href="terms.html"', 'href="/terms.html"')
 (ROOT / "404.html").write_text(nf)
 
 # sprite into the home page
